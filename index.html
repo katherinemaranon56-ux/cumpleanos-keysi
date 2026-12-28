@@ -4,39 +4,79 @@
 <meta name="theme-color" content="#171615">
 <title>Para Keysi, mi bb | Feliz cumpleaños</title>
 <style>
-:root{--ink:#171615;--paper:#f1eadf;--cream:#e5d8c7;--gold:#b69a70;--muted:#b8ada1}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:Georgia,'Times New Roman',serif}
-.cover{min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:7vw;position:relative;background:radial-gradient(ellipse at 15% 15%,#47302d 0,transparent 42%),linear-gradient(130deg,#171615,#292322 65%,#171615)}
-.cover:after{content:"";position:absolute;inset:18px;border:1px solid #b69a7045;pointer-events:none}
-.eyebrow,.date,.num{font:11px/1.5 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(3.5rem,8vw,8.5rem);line-height:.86;font-weight:400;letter-spacing:-.06em;margin:22px 0}
-h1 span{display:block;color:var(--gold);font-style:italic;font-size:.56em;margin-top:18px}
-.cover p{max-width:440px;color:#d8cfc4;font-size:1.1rem;line-height:1.8}
-.hero-frame{height:min(72vh,680px);min-height:420px;border:1px solid #b69a7070;padding:12px;transform:rotate(1.3deg)}
-.hero-frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:saturate(.84)}
-.hero-note{position:relative;display:table;margin-top:-55px;margin-left:-24px;background:var(--paper);color:var(--ink);padding:13px 18px;font-size:13px;font-style:italic}
-.open-btn{display:inline-block;margin-top:20px;padding:14px 22px;border:1px solid var(--gold);text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-section{padding:95px max(7vw,24px);max-width:1200px;margin:auto}
-.head{display:flex;align-items:baseline;gap:18px;margin-bottom:32px}h2{font-size:clamp(2.2rem,5vw,4.5rem);font-weight:400;line-height:1;margin:0;letter-spacing:-.04em}
-.intro{display:grid;grid-template-columns:1fr 1.2fr;gap:7vw}
-.lead{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.5;color:var(--cream);margin:0}
-.copy{font:16px/1.9 Arial,sans-serif;color:#c8beb3;max-width:850px}.copy p{margin:0 0 18px}
-.dark{background:#211e1c;max-width:none;padding-left:max(7vw,24px);padding-right:max(7vw,24px)}
-.inner{max-width:1050px;margin:auto}.story{font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.8;color:var(--cream);max-width:900px}
+
+:root{--ink:#11100f;--panel:#1b1918;--paper:#f3ede4;--muted:#c0b5a8;--wine:#6d3c43;--gold:#c2a77e;--line:#bda17a55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:30px}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Georgia,"Times New Roman",serif}
+a{color:inherit}
+.topbar{position:absolute;z-index:5;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:26px 6vw;font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#eee4d8}
+.topbar .mark{color:var(--gold)}
+.cover{min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:110px 9vw 75px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 17% 27%,#53332f 0,transparent 35%),radial-gradient(ellipse at 83% 85%,#392629 0,transparent 35%),linear-gradient(135deg,#11100f,#211c1b 62%,#151312)}
+.cover:before{content:"";position:absolute;inset:22px;border:1px solid var(--line);pointer-events:none}
+.cover-copy{position:relative;z-index:1}
+.eyebrow,.date,.num{font:10px/1.6 Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(4.5rem,10vw,10rem);line-height:.78;font-weight:400;letter-spacing:-.075em;margin:28px 0 30px}
+h1 span{display:block;color:var(--gold);font-style:italic;font-size:.48em;letter-spacing:-.035em;margin:24px 0 0 7px}
+.cover p{max-width:410px;color:#d6cbc0;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.9;margin:25px 0}
+.cover-art{height:min(72vh,690px);min-height:450px;position:relative;padding:13px;border:1px solid #c2a77e66;transform:rotate(1deg);box-shadow:20px 25px 70px #0008}
+.cover-art:before{content:"";position:absolute;inset:23px -22px -22px 23px;border:1px solid #c2a77e66;z-index:0}
+.cover-art img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 18%;filter:saturate(.78) contrast(1.06)}
+.cover-stamp{position:absolute;bottom:35px;left:-38px;z-index:2;background:var(--paper);color:#231e1b;padding:17px 23px;box-shadow:0 12px 35px #0007;font-size:14px;font-style:italic}
+.open-btn{display:inline-flex;align-items:center;gap:15px;margin-top:14px;padding:15px 0;border-bottom:1px solid var(--gold);text-decoration:none;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--paper)}
+.open-btn:after{content:"↘";font-size:16px;color:var(--gold)}
+section{padding:110px max(9vw,28px);max-width:1300px;margin:auto}
+.section-head{display:flex;align-items:center;gap:17px;margin-bottom:38px}
+.section-head:after{content:"";height:1px;background:var(--line);flex:1}
+h2{font-size:clamp(2.6rem,5.5vw,5.4rem);font-weight:400;line-height:.98;margin:0;letter-spacing:-.055em}
+.intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:9vw;align-items:start}
+.lead{font-size:clamp(1.55rem,2.7vw,2.5rem);line-height:1.35;color:#e7dbcc;margin:0;max-width:450px}
+.copy{font:15px/2 Arial,sans-serif;color:#c9beb2;max-width:760px}
+.copy p{margin:0 0 21px}
+.dark{max-width:none;background:linear-gradient(120deg,#201b1a,#171514);padding-left:max(9vw,28px);padding-right:max(9vw,28px);position:relative}
+.inner{max-width:1120px;margin:auto}
+.story{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.75;color:#e5d9cb;max-width:940px;margin:0 0 24px}
 .story em{color:var(--gold)}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
-.strip img{width:100%;height:250px;object-fit:cover;filter:saturate(.8)}figure{margin:0}
-figcaption{font:12px/1.6 Arial,sans-serif;color:var(--muted);padding:11px 5px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
-.photo{background:#211e1c;padding:9px 9px 14px;box-shadow:0 12px 35px #0003}
-.photo:nth-child(3n+2){margin-top:38px}.photo img{display:block;width:100%;height:330px;object-fit:cover;filter:saturate(.82)}
-.end{background:linear-gradient(145deg,#332326,#1b1918);max-width:none;text-align:center;padding:105px 24px}
-.endbox{max-width:760px;margin:auto}.end h2{color:var(--gold);font-style:italic;margin:18px 0 28px}
-.end p{font-size:1.15rem;line-height:1.9;color:#e2d8ce}.sign{margin-top:35px;color:var(--gold);font-style:italic;font-size:1.5rem}
-footer{text-align:center;padding:28px;color:#8e8379;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
-@media(max-width:760px){.cover{grid-template-columns:1fr;padding:60px 28px 45px;gap:35px}.hero-frame{height:58vh;min-height:360px;width:86%;margin:auto}section{padding:72px 25px}.intro{grid-template-columns:1fr;gap:22px}.strip{grid-template-columns:1fr 1fr}.strip img{height:190px}.gallery{grid-template-columns:1fr 1fr;gap:13px}.photo:nth-child(3n+2){margin-top:0}.photo:nth-child(odd){margin-top:20px}.photo img{height:230px}}
+.strip{display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:17px;margin-top:52px;align-items:center}
+.strip figure:nth-child(2){margin-top:55px}
+.strip img{display:block;width:100%;height:270px;object-fit:cover;filter:saturate(.78)}
+.strip figure:nth-child(2) img{height:220px}
+.strip figure{border:1px solid #b69a7044;padding:8px}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:start}
+.photo{grid-column:span 4;background:#1c1918;padding:9px;border:1px solid #b69a7030}
+.photo:nth-child(3n+2){grid-column:span 4;margin-top:75px}
+.photo:nth-child(3n){grid-column:span 4;margin-top:25px}
+.photo img{display:block;width:100%;height:360px;object-fit:cover;filter:saturate(.78) contrast(1.03)}
+.photo:nth-child(4n+1) img{height:420px}
+.end{max-width:none;text-align:center;background:radial-gradient(ellipse at 50% 0%,#563239 0,transparent 55%),#1a1716;padding:130px 28px 120px;border-top:1px solid var(--line)}
+.endbox{max-width:760px;margin:auto}
+.end h2{font-size:clamp(3rem,6vw,6rem);color:var(--gold);font-style:italic;margin:24px 0 35px}
+.end p{font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.95;color:#e1d6cb}
+.sign{margin-top:45px;color:var(--gold);font-style:italic;font-size:1.55rem}
+footer{display:flex;justify-content:space-between;padding:25px 7vw;color:#81766c;font:9px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;border-top:1px solid #ffffff12}
+@media(max-width:760px){
+ .topbar{padding:23px 27px}
+ .cover{grid-template-columns:1fr;padding:105px 32px 65px;gap:48px}
+ .cover:before{inset:12px}
+ .cover-art{height:58vh;min-height:390px;width:83%;margin:0 auto}
+ .cover-stamp{left:-28px;bottom:28px}
+ section{padding:78px 27px}
+ .intro{grid-template-columns:1fr;gap:25px}
+ .strip{grid-template-columns:1fr 1fr;gap:12px}
+ .strip figure:last-child{display:none}
+ .strip img,.strip figure:nth-child(2) img{height:210px}
+ .strip figure:nth-child(2){margin-top:30px}
+ .gallery{grid-template-columns:repeat(2,1fr);gap:12px}
+ .photo,.photo:nth-child(3n+2),.photo:nth-child(3n){grid-column:span 1;margin-top:0}
+ .photo:nth-child(odd){margin-top:25px}
+ .photo img,.photo:nth-child(4n+1) img{height:250px}
+ .end{padding:90px 27px}
+ footer{padding:22px 27px;gap:15px;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 </style></head><body>
+<nav class="topbar"><span class="mark">Un recuerdo para Keysi</span><span>28 · 12 · 2026</span></nav>
 <header class="cover" id="inicio">
 <div><div class="eyebrow">28 de diciembre · 2002—2026</div>
 <h1>Keysi<span>mi bb</span></h1><div class="date">24 años · Una amiga que quiero mucho</div>
